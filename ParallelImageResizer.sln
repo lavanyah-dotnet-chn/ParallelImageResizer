@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParallelImageResizer", "ParallelImageResizer\ParallelImageResizer.csproj", "{4A157D09-1AC7-4A0A-9FD0-4EC3ABA791D0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A157D09-1AC7-4A0A-9FD0-4EC3ABA791D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A157D09-1AC7-4A0A-9FD0-4EC3ABA791D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A157D09-1AC7-4A0A-9FD0-4EC3ABA791D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A157D09-1AC7-4A0A-9FD0-4EC3ABA791D0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0A4F78FE-535D-47B6-A04C-6E0EBEF45369}
+	EndGlobalSection
+EndGlobal
